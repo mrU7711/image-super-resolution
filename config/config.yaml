@@ -1,0 +1,11 @@
+model:
+  architecture: "srcnn"
+  upscale_factor: 2
+  channels: 1
+training:
+  batch_size: 16
+  epochs: 50
+  learning_rate: 0.001
+  patch_size: 64
+data:
+  scale: 2
